@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T04:36:34.630860+00:00",
+  "updated": "2026-12-10T20:10:29.823828+00:00",
   "overall": "All systems operational",
   "overall_ok": true,
   "checks": [
@@ -8,7 +8,7 @@
       "url": "https://huloglobal.com/vendure-plugins/",
       "ok": true,
       "status": 200,
-      "ms": 597,
+      "ms": 1845,
       "err": null,
       "uptime_24h": 99.65,
       "uptime_30d": 100.0
@@ -18,7 +18,7 @@
       "url": "https://huloglobal.com/legal/terms/",
       "ok": true,
       "status": 200,
-      "ms": 823,
+      "ms": 1428,
       "err": null,
       "uptime_24h": 99.65,
       "uptime_30d": 100.0
@@ -28,7 +28,7 @@
       "url": "https://huloglobal.com/legal/privacy/",
       "ok": true,
       "status": 200,
-      "ms": 409,
+      "ms": 3528,
       "err": null,
       "uptime_24h": 100.0,
       "uptime_30d": 100.0
@@ -38,7 +38,7 @@
       "url": "https://huloglobal.com/licence/buy/vendure-plugin-email-tracking",
       "ok": true,
       "status": 200,
-      "ms": 352,
+      "ms": 1789,
       "err": null,
       "uptime_24h": 99.65,
       "uptime_30d": 100.0
@@ -48,7 +48,7 @@
       "url": "https://huloglobal.com/licence/buy/vendure-plugin-geo-block",
       "ok": true,
       "status": 200,
-      "ms": 381,
+      "ms": 1065,
       "err": null,
       "uptime_24h": 100.0,
       "uptime_30d": 100.0
@@ -58,17 +58,17 @@
       "url": "https://huloglobal.com/licence/buy/vendure-plugin-visitor-analytics",
       "ok": true,
       "status": 200,
-      "ms": 188,
+      "ms": 859,
       "err": null,
       "uptime_24h": 99.31,
-      "uptime_30d": 98.88
+      "uptime_30d": 98.86
     },
     {
       "name": "Forgot key",
       "url": "https://huloglobal.com/licence/forgot",
       "ok": true,
       "status": 200,
-      "ms": 542,
+      "ms": 2024,
       "err": null,
       "uptime_24h": 99.65,
       "uptime_30d": 100.0
@@ -78,7 +78,7 @@
       "url": "https://huloglobal.com/licence/privacy",
       "ok": true,
       "status": 200,
-      "ms": 567,
+      "ms": 413,
       "err": null,
       "uptime_24h": 100.0,
       "uptime_30d": 100.0
@@ -88,7 +88,7 @@
       "url": "https://elite.charity/licence/buy/vendure-plugin-geo-block?plan=monthly",
       "ok": true,
       "status": 301,
-      "ms": 780,
+      "ms": 1638,
       "err": null,
       "uptime_24h": 100.0,
       "uptime_30d": 100.0
@@ -98,17 +98,17 @@
       "url": "https://elite.charity/geo-block/presets",
       "ok": true,
       "status": 200,
-      "ms": 1557,
+      "ms": 1209,
       "err": null,
       "uptime_24h": 99.65,
-      "uptime_30d": 98.88
+      "uptime_30d": 98.86
     },
     {
       "name": "Email-track status",
       "url": "https://elite.charity/email-track/status",
       "ok": true,
       "status": 401,
-      "ms": 357,
+      "ms": 2970,
       "err": null,
       "uptime_24h": 100.0,
       "uptime_30d": 100.0
@@ -118,7 +118,7 @@
       "url": "https://elite.charity/geo-block/status",
       "ok": true,
       "status": 401,
-      "ms": 466,
+      "ms": 1111,
       "err": null,
       "uptime_24h": 100.0,
       "uptime_30d": 100.0
@@ -128,7 +128,7 @@
       "url": "https://elite.charity/ees/visitors/status",
       "ok": true,
       "status": 401,
-      "ms": 140,
+      "ms": 1078,
       "err": null,
       "uptime_24h": 100.0,
       "uptime_30d": 100.0
@@ -138,7 +138,7 @@
       "url": "https://elite.charity/licence/revoked.json",
       "ok": true,
       "status": 200,
-      "ms": 472,
+      "ms": 512,
       "err": null,
       "uptime_24h": 99.65,
       "uptime_30d": 100.0
@@ -148,7 +148,7 @@
       "url": "https://status.huloglobal.com/",
       "ok": true,
       "status": 200,
-      "ms": 449,
+      "ms": 1662,
       "err": null,
       "uptime_24h": 100.0,
       "uptime_30d": 100.0
@@ -158,7 +158,7 @@
       "url": "https://exceeded.github.io/hulo-status-page/",
       "ok": true,
       "status": 200,
-      "ms": 73,
+      "ms": 85,
       "err": null,
       "uptime_24h": 100.0,
       "uptime_30d": 100.0
